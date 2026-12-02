@@ -147,3 +147,13 @@ function applyTech() {
 showTech.addEventListener('change', () => { savePref('showTech', showTech.checked); applyTech(); });
 window.addEventListener('pageshow', applyTech);
 applyTech();
+
+// Phones: the list options stay folded behind the options button until asked for.
+document.querySelectorAll('.options-toggle').forEach(button => {
+  const heading = button.closest('.section-heading');
+  button.addEventListener('click', () => {
+    const open = !heading.classList.contains('options-open');
+    heading.classList.toggle('options-open', open);
+    button.setAttribute('aria-expanded', String(open));
+  });
+});
