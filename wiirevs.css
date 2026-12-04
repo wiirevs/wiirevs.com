@@ -105,7 +105,7 @@
 .game-caption h3{text-transform:uppercase}
 
 .game-card[hidden]{display:none}.game-screen--tbc{cursor:default}.game-screen--tbc .gameplay-art{display:none}.game-screen--tbc .preview-label{opacity:1}
-.game-tech{display:none;grid-column:1/-1;margin:10px 0 0;padding:9px 0 0 16px;border-top:1px solid #d8dee3;font-size:12px;line-height:1.5;color:var(--muted);text-wrap:pretty}.show-tech .game-tech{display:block}.game-tech li{margin:3px 0}.game-tech li::marker{color:var(--cyan)}.game-tech code{font-size:.92em}
+.game-tech{display:none;grid-column:1/-1;margin:10px 0 0;padding:9px 0 0 16px;border-top:1px solid #d8dee3;font-size:12px;line-height:1.5;color:var(--muted);text-wrap:pretty}.show-tech .game-tech{display:block}.game-tech li{margin:3px 0;text-wrap:pretty}.game-tech li::marker{color:var(--cyan)}.game-tech code{font-size:.92em}
 @container(max-width:290px){.game-tech{grid-row:5}}
 
 .new-badge{display:none;position:absolute;top:8px;left:8px;padding:3px 9px;color:#fff;background:var(--cyan);border-radius:8px;z-index:2;font:700 11px/1.5 system-ui,sans-serif;letter-spacing:.6px;text-transform:uppercase;box-shadow:0 1px 3px #0003;pointer-events:none}.game-card[data-new] .new-badge{display:block}
