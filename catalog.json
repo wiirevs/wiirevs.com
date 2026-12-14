@@ -2,6 +2,10 @@
   "version": 1,
   "generated": "2026-12-14",
   "base_url": "https://wiirevs.com/",
+  "news": {
+    "title": "Welcome to WiiRevs Pit Lane",
+    "body": "Browse, download, update, and launch WiiRevs ports directly on your Wii.\n\nNew releases and updates appear automatically under New & Updates. Press HOME to hide the menu and browse screenshots."
+  },
   "games": [
     {
       "slug": "boogwing",
