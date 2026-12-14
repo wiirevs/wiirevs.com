@@ -216,12 +216,14 @@ refresh</span></span><span class="capability" title="English translation"><img c
       <section class="install-section" id="install" aria-labelledby="install-title">
         <h2 id="install-title">Installing on Wii</h2>
         <p>You’ll need a <a href="https://wii.hacks.guide">modded Wii</a> with the <a href="https://wiibrew.org/wiki/Homebrew_Channel">Homebrew Channel</a> installed and a FAT32-formatted SD card.</p>
+        <p>The easiest way to install and stay up to date is <strong><a href="https://github.com/wiirevs/pitlane/releases">WiiRevs Pit Lane</a></strong>, our on-Wii launcher, downloader, and updater:</p>
         <ol>
-          <li><strong>Download a port.</strong> Follow the game’s Download link to its external release page and get the Wii package.</li>
-          <li><strong>Copy it to your SD card.</strong> Extract the package and copy its contents to the card’s root, keeping the folder structure. The app belongs in <code>apps/game-folder/boot.dol</code>, alongside any supplied <code>meta.xml</code> and <code>icon.png</code>.</li>
-          <li><strong>Add any required game data.</strong> Follow the port’s included instructions for the files, versions and folder names it needs. Game data often goes in a separate folder at the card’s root, rather than inside <code>apps</code>. <em>Please&nbsp;provide your own game content. We can’t help you find or obtain it.</em></li>
-          <li><strong>Launch from the Homebrew Channel.</strong> Safely eject the card, insert it into your Wii, open the Homebrew Channel and select the game.</li>
+          <li><strong>Install WiiRevs Pit Lane.</strong> Download <code>pitlane.zip</code> from the <a href="https://github.com/wiirevs/pitlane/releases">Pit Lane releases page</a>, extract it to the root of your SD card (<code>apps/wiirevs_launcher/</code>), and launch it from the Homebrew Channel.</li>
+          <li><strong>Download and update ports on your Wii.</strong> Pit Lane fetches the catalog, downloads releases directly from GitHub, verifies SHA-256 checksums, and keeps your existing saves and settings intact.</li>
+          <li><strong>Add any required game data.</strong> Each port’s game data belongs in <code>sd:/wiirevs/&lt;game&gt;/</code> (or <code>usb1:/wiirevs/&lt;game&gt;/</code>). <em>Please&nbsp;provide your own game content. We can’t help you find or obtain it.</em></li>
+          <li><strong>Launch and play.</strong> Start any installed port from Pit Lane (or the Homebrew Channel). Quitting a game launched from Pit Lane returns straight back to Pit Lane.</li>
         </ol>
+        <p>Prefer to install manually? Follow any game’s Download link, extract its zip to the root of your SD card (keeping the <code>apps/</code> and <code>wiirevs/</code> folders), add the required game data, and launch it from the Homebrew Channel.</p>
       </section>
       <section class="install-section" id="sd-card" aria-labelledby="sd-card-title">
         <h2 id="sd-card-title">Check your SD card</h2>
