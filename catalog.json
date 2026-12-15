@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-15T03:02:23.779Z",
+  "generated": "2026-12-15T05:02:32.337Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.14",
@@ -15,6 +15,31 @@
     }
   ],
   "games": [
+    {
+      "slug": "aligator",
+      "name": "Alligator Hunt",
+      "developer": "Gaelco",
+      "year": 1994,
+      "platform": "Arcade",
+      "bonus": true,
+      "release_date": "2026-12-15",
+      "latest_release": "v2026.12.15",
+      "repo": "wiirevs/aligator",
+      "download_url": "https://github.com/wiirevs/aligator/releases",
+      "sha256": "e15600091df00740b553f11a1418c6ea25f27caa2267ccf5bf7fb7a0a08a59a1",
+      "title_image": "images/aligator-title.png",
+      "gameplay_image": "images/aligator-gameplay.png",
+      "players": "2 co-op",
+      "capabilities": [
+        "motion",
+        "gamecube",
+        "classic",
+        "remote",
+        "edtv",
+        "pointer",
+        "60hz"
+      ]
+    },
     {
       "slug": "boogwing",
       "name": "Boogie Wings",
