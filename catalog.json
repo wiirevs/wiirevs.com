@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T05:19:00.062Z",
+  "generated": "2026-12-18T08:13:18.751Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.14",
@@ -269,10 +269,10 @@
       "platform": "PS1",
       "bonus": false,
       "release_date": "2026-12-14",
-      "latest_release": "v2026.12.15",
+      "latest_release": "v2026.12.18",
       "repo": "wiirevs/rrtype4",
       "download_url": "https://github.com/wiirevs/rrtype4/releases",
-      "sha256": "665ff25ddb558887fd6eb73ae3ca327ff217c9acdbfcc6a2922c5be2ab3485ad",
+      "sha256": "3fa5e91f14c6b233d6530991c308234761dafd7e6dd832bb1923970340c51d34",
       "title_image": "images/rrtype4-title.png",
       "gameplay_image": "images/rrtype4-gameplay.png",
       "players": "2 versus, split-screen",
