@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T08:13:18.751Z",
+  "generated": "2026-12-18T09:56:37.606Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.14",
@@ -683,10 +683,10 @@
       "platform": "PS1",
       "bonus": false,
       "release_date": "2026-12-08",
-      "latest_release": "v2026.12.08.3",
+      "latest_release": "v2026.12.18",
       "repo": "wiirevs/wipeout3se",
       "download_url": "https://github.com/wiirevs/wipeout3se/releases",
-      "sha256": "bb21322b93b029ea4f20beca3f6bfa7382798fb1066a09157d44271058d15b90",
+      "sha256": "cf98e1a9c1d5a8f3bb0af8df2f5d5474add1a222a0c224e21ad29c8f4724d303",
       "title_image": "images/wipeout3se-title.png",
       "gameplay_image": "images/wipeout3se-gameplay.png",
       "players": "2 versus, split-screen",
