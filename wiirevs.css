@@ -118,3 +118,9 @@
 /* Four header links: each stays on one line, and on a phone the header stacks and centers cleanly */
 .header-link{white-space:nowrap}
 @media(max-width:640px){.site-header{flex-direction:column;align-items:center;gap:10px;padding-top:24px}.header-nav{flex-wrap:wrap;justify-content:center;gap:2px 16px}.header-link{padding:6px 0}}
+/* Phones: one game per row, so each screen and its capability icons get the full width */
+@media(max-width:480px){.game-grid,.bonus-section--inline .game-grid,#bonus-game-grid{grid-template-columns:1fr;gap:32px}}
+/* One game per row has room for larger caption text: title, maker line and tech notes */
+@media(max-width:480px){.game-caption h3{font-size:16px}.game-caption h3.game-title-nowrap{font-size:clamp(12px,4vw,16px)!important}.game-caption .game-maker{font-size:11px}.game-tech{font-size:13.5px}}
+/* No orphans anywhere: pretty wrapping for all running text, balanced headings */
+p,li,dd,dt,figcaption,blockquote{text-wrap:pretty}h1,h2,h3,h4{text-wrap:balance}
