@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-16T13:38:39.133Z",
+  "generated": "2026-12-18T05:18:09.012Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.14",
@@ -372,10 +372,10 @@
       "platform": "PS1",
       "bonus": true,
       "release_date": "2026-12-03",
-      "latest_release": "v2026.12.10",
+      "latest_release": "v2026.12.18",
       "repo": "wiirevs/rakugaki",
       "download_url": "https://github.com/wiirevs/rakugaki/releases",
-      "sha256": "1b85e12f25a3ec5e34e2b9c9c1f6caade28615248957ada525b73cff8bcd4ea7",
+      "sha256": "0a3c354e067bb0437c61d8dfd3cf579460a81e861bbb484220aba0dfaa177456",
       "title_image": "images/rakugaki-title.png",
       "gameplay_image": "images/rakugaki-gameplay.png",
       "players": "4 versus",
