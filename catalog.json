@@ -1,13 +1,18 @@
 {
   "version": 1,
-  "generated": "2026-12-19T14:29:23.236Z",
+  "generated": "2026-12-19T15:27:27.417Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
-    "latest_release": "v2026.12.14",
+    "latest_release": "v2026.12.19",
     "repo": "wiirevs/pitlane",
-    "sha256": "b5b6801a8c6d15655688c874a66572f6806a9276424eefc6d15a2e18c8d455c8"
+    "sha256": "b40b25726484b6fd3304d254f99dad85b93c894d0048d96fbb6f8b4db5d44660"
   },
   "news": [
+    {
+      "date": "2026-12-19",
+      "title": "Pit Lane v2026.12.19",
+      "body": "Update Pit Lane from the top of the main page to get these:\n\nCheck Files: on an installed game's page, Pit Lane checks the game's folder against its file list and shows each file as OK, missing, or wrong. Full Check also compares checksums. ROMs > Check All Games checks every installed game at once.\n\nROM List: if you keep your own dumps on a server at home, list them in sd:/wiirevs/pitlane/roms.txt, one game and address per line, and Pit Lane downloads them into the right folder, unzips them, and checks them. Help > ROM List explains the format.\n\nUpdate All now finishes on the Installed filter, so your updated games are ready to play."
+    },
     {
       "date": "2026-12-14",
       "title": "Welcome to WiiRevs Pit Lane!",
