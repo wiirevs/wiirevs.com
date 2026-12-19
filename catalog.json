@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T15:27:27.417Z",
+  "generated": "2026-12-19T15:35:26.232Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.19",
@@ -10,7 +10,7 @@
   "news": [
     {
       "date": "2026-12-19",
-      "title": "Pit Lane v2026.12.19",
+      "title": "ROM audit and trusted downloads",
       "body": "Update Pit Lane from the top of the main page to get these:\n\nCheck Files: on an installed game's page, Pit Lane checks the game's folder against its file list and shows each file as OK, missing, or wrong. Full Check also compares checksums. ROMs > Check All Games checks every installed game at once.\n\nROM List: if you keep your own dumps on a server at home, list them in sd:/wiirevs/pitlane/roms.txt, one game and address per line, and Pit Lane downloads them into the right folder, unzips them, and checks them. Help > ROM List explains the format.\n\nUpdate All now finishes on the Installed filter, so your updated games are ready to play."
     },
     {
