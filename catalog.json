@@ -1,13 +1,18 @@
 {
   "version": 1,
-  "generated": "2026-12-19T15:37:47.154Z",
+  "generated": "2026-12-19T16:02:03.532Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
-    "latest_release": "v2026.12.19.2",
+    "latest_release": "v2026.12.19.3",
     "repo": "wiirevs/pitlane",
-    "sha256": "5f5e7e2e987cb254e89c3c95dfb33dea8f3fd7b4e9afca3d411cf0ee441c4dec"
+    "sha256": "8b1f6857852faec3c89bf5e333da171a20ccd096c0f1c765549f3e812ecac5d6"
   },
   "news": [
+    {
+      "date": "2026-12-19",
+      "title": "Release notes for every game",
+      "body": "Update Pit Lane from the top of the main page to get these:\n\nRelease Notes: open any game and choose Release Notes to see what changed in its last five releases, newest first.\n\nCheck Files now accepts the file names from older MAME sets for Radikal Bikers and Speed Up, which the games also read."
+    },
     {
       "date": "2026-12-19",
       "title": "ROM audit and trusted downloads",

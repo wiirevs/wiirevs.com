@@ -1,0 +1,529 @@
+{
+ "version": 1,
+ "games": {
+  "aligator": [
+   {
+    "tag": "v2026.12.15",
+    "date": "2026-12-15",
+    "text": "First release."
+   }
+  ],
+  "boogwing": [
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "New: a 240p option (Video in the menu), and Picture Width (Auto by default)."
+   },
+   {
+    "tag": "v2026.12.09",
+    "date": "2026-12-09",
+    "text": "First release."
+   }
+  ],
+  "bublbobl": [
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "New: Picture Width in the menu (Auto by default), and Video names the console's own mode beside 240p. On the GameCube controller Z opens the menu and R adds a coin."
+   },
+   {
+    "tag": "v2026.11.26",
+    "date": "2026-11-26",
+    "text": "New: each player's rumble goes only to the controller they're playing with, and only that controller plays."
+   },
+   {
+    "tag": "v2026.11.25",
+    "date": "2026-11-25",
+    "text": "New: the game's files can be on a USB drive, in usb1:/wiirevs/bublbobl/. The SD card's are used when both have them."
+   },
+   {
+    "tag": "v2026.11.23",
+    "date": "2026-11-23",
+    "text": "New: Stretch now keeps Aspect's height and stretches the picture wide on a widescreen TV, instead of filling the whole screen."
+   },
+   {
+    "tag": "v2026.11.22",
+    "date": "2026-11-22",
+    "text": "New: a Stretch picture mode, which fills the whole screen, and clearer help for each Picture mode in the pause menu."
+   }
+  ],
+  "flicky": [
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "New: Picture Width in the menu (Auto by default), and Video names the console's own mode beside 240p. On the GameCube controller Z opens the menu and R adds a coin."
+   },
+   {
+    "tag": "v2026.12.02",
+    "date": "2026-12-02",
+    "text": "Fixed: a GameCube controller now works as player 2 (player 1's controller used to play both turns)."
+   },
+   {
+    "tag": "v2026.11.30",
+    "date": "2026-11-30",
+    "text": "First release."
+   }
+  ],
+  "galpanix": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
+   },
+   {
+    "tag": "v2026.11.26",
+    "date": "2026-11-26",
+    "text": "New: only the controller you're playing with rumbles, the Wii Remote or the GameCube controller, not both."
+   },
+   {
+    "tag": "v2026.11.25",
+    "date": "2026-11-25",
+    "text": "New: the game's files can be on a USB drive, in usb1:/wiirevs/gpx/. The SD card's are used when both have them."
+   },
+   {
+    "tag": "v2026.11.24",
+    "date": "2026-11-24",
+    "text": "The game isn't included. D5 offers the final edition as a free download from its own site: http://mapleford.net/d5-dot/gpx/download.html"
+   }
+  ],
+  "gticlub2": [
+   {
+    "tag": "v2026.12.02",
+    "date": "2026-12-02",
+    "text": "Fixed: the GameCube controller works (it wasn't seen at all). New: Classic Controller support, only the controller you last used plays and rumbles, and Controls > Buttons in the menu changes what each button does."
+   },
+   {
+    "tag": "v2026.12.01",
+    "date": "2026-12-01",
+    "text": "First release."
+   }
+  ],
+  "gticlub": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
+   },
+   {
+    "tag": "v2026.11.26",
+    "date": "2026-11-26",
+    "text": "New: smoother sound in races (no more stutter), and only the controller you're playing with rumbles."
+   },
+   {
+    "tag": "v2026.11.25",
+    "date": "2026-11-25",
+    "text": "New: the game's files can be on a USB drive, in usb1:/wiirevs/gticlub/. The SD card's are used when both have them."
+   },
+   {
+    "tag": "v2026.11.24",
+    "date": "2026-11-24",
+    "text": "New: only the controller you last used plays, so a Wii Remote left lying around no longer steers while you play with another controller. The menu also moves with the stick."
+   },
+   {
+    "tag": "v2026.11.23",
+    "date": "2026-11-23",
+    "text": "New: Stretch now keeps Aspect's height and stretches the picture wide on a widescreen TV, instead of filling the whole screen."
+   }
+  ],
+  "augusta": [
+   {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "text": "New: Harukanaru Augusta for Wii, with English subtitles for the commentary, English captions and tooltips for the Japanese-only menus, and an optional English voice pack (augusta-english-voice.zip)."
+   }
+  ],
+  "katamari": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "WiiConnect24 is now switched off while the game runs, so its traffic can't stall the game's streaming from the SD card."
+   },
+   {
+    "tag": "v2026.12.05",
+    "date": "2026-12-05",
+    "text": "Fixed: objects now appear in the Collection's object pages (#7)."
+   },
+   {
+    "tag": "v2026.11.29",
+    "date": "2026-11-29",
+    "text": "New: fixed corrupted results screen after completing a stage"
+   },
+   {
+    "tag": "v2026.11.28",
+    "date": "2026-11-28",
+    "text": "New: fixed a crash after level results, and a minor seam issue in the King's speech bubble."
+   },
+   {
+    "tag": "v2026.11.27",
+    "date": "2026-11-27",
+    "text": "New: crash fix, added movies, more accurate, 3% speed-up optimisations"
+   }
+  ],
+  "orunners": [
+   {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "text": "New: on the sideways Wii Remote 1 accelerates and 2 brakes, D-pad up is the DJ button and D-pad down plays the next song. Controls saved by an earlier version take these new buttons once. The missing-files screen shows the folder with one slash."
+   },
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "New: the race starts sooner, without the 20-second wait for challengers, and Picture Width in the menu (Auto by default). On the GameCube controller Z opens the menu and D-pad up is the DJ button."
+   },
+   {
+    "tag": "v2026.11.30",
+    "date": "2026-11-30",
+    "text": "New: a 240p option (Video in the menu)."
+   },
+   {
+    "tag": "v2026.11.29",
+    "date": "2026-11-29",
+    "text": "First release."
+   }
+  ],
+  "rrtype4": [
+   {
+    "tag": "v2026.12.19.2",
+    "date": "2026-12-19",
+    "text": "New in Debug: turn on Home Takes Screenshot, and a quick press of HOME saves a screenshot to sd:/wiirevs/rrtype4/ while the game carries on, with its number shown top right for a moment. Hold HOME for half a second to open the menu.\n\nDebug > Screenshots lists the screenshots on the SD card, newest first: choose one to see it full screen, Left/Right for the next one, any other button to go back. Once opened with A+B+HOME, Debug stays in the menu until you close the game."
+   },
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: thin lines in the sky and on track scenery with Filter on, on every course. This was a really fun one to track down and fix.\n\nTo be sure of it, we built automated driving: it drives a lap of every course, forward and reversed, in several video settings, and checks each frame for textures bleeding in from their neighbours. Every R4 release will go through it from now on.\n\nFixed: a crash on the missing-disc screen."
+   },
+   {
+    "tag": "v2026.12.18.2",
+    "date": "2026-12-18",
+    "text": "Fixed: the game no longer crashes with a red screen when you save and take a new car after a Grand Prix race.\n\nFixed: no dark lines over the trees with Filter on.\n\nFixed: A and 1 (A on the Classic Controller and GameCube controller) skip the replay after a race and move on through the Result screens."
+   },
+   {
+    "tag": "v2026.12.18",
+    "date": "2026-12-18",
+    "text": "Fixed: the 240p video mode no longer crashes, at boot or in play, and shows the full picture.\n\nFaster: the game starts about 3 seconds sooner, and the HD HUD textures are smaller."
+   },
+   {
+    "tag": "v2026.12.15",
+    "date": "2026-12-15",
+    "text": "Fixed: saving and loading on the memory card work (saving always failed before).\n\nFixed: A confirms in the Grand Prix pause menu.\n\nFixed: a Wii U Pro Controller's analog stick no longer steers by itself when left alone.\n\nChanged: the Debug page's rows are named Save Screenshot and Save Perf Snapshot."
+   }
+  ],
+  "racingj": [
+   {
+    "tag": "v2026.12.13",
+    "date": "2026-12-13",
+    "text": "Fixed: a memory leak in drawing that could crash a screen drawn a certain way, model after model (it crashed Thrill Drive's attract mode). No Racing Jam screen is known to hit it; this is a precaution."
+   },
+   {
+    "tag": "v2026.12.12",
+    "date": "2026-12-12",
+    "text": "Fixed: the screens' frames and panels line up with the 3D picture again. They were drawn 4 pixels to the left, so on the Get Ready to Jam screen the car looked off-centre in its frame. Fixed: the Super picture mode's edges. New: Debug > Save Screenshot (open the menu with A+B+HOME) saves the picture as a PNG in sd:/wiirevs/racingj/."
+   },
+   {
+    "tag": "v2026.12.07.2",
+    "date": "2026-12-07",
+    "text": "Fixed: the course, car and transmission select screens load their pictures much faster, so the sound no longer stutters there."
+   },
+   {
+    "tag": "v2026.12.07",
+    "date": "2026-12-07",
+    "text": "Known issue: the sound can stutter briefly on the course, car and transmission select screens while they load their pictures. Races aren't affected. A fix is planned for an update."
+   }
+  ],
+  "racingj2": [
+   {
+    "tag": "v2026.12.13",
+    "date": "2026-12-13",
+    "text": "Fixed: a memory leak in drawing that could crash a screen drawn a certain way, model after model (it crashed Thrill Drive's attract mode). No Racing Jam: Chapter II screen is known to hit it; this is a precaution."
+   },
+   {
+    "tag": "v2026.12.12",
+    "date": "2026-12-12",
+    "text": "Fixed: the screens' frames and panels line up with the 3D picture again. They were drawn 4 pixels to the left, so on the Get Ready to Jam screen the car looked off-centre in its frame. Fixed: the Super picture mode's edges. New: Debug > Save Screenshot (open the menu with A+B+HOME) saves the picture as a PNG in sd:/wiirevs/racingj2/."
+   },
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "Racing Jam: Chapter II (Konami, 1998) for Wii. Unzip to the root of the SD card and add your ROM files: see the README."
+   }
+  ],
+  "radikalb": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz.\n\nScanlines are now drawn only in 480p: at 480i and in 50 Hz modes they flickered or disappeared."
+   },
+   {
+    "tag": "v2026.11.26",
+    "date": "2026-11-26",
+    "text": "New: the GameCube controller rumbles too, when it's the one you're playing with."
+   },
+   {
+    "tag": "v2026.11.25",
+    "date": "2026-11-25",
+    "text": "New: the game's files can be on a USB drive, in usb1:/wiirevs/radikalb/. The SD card's are used when both have them."
+   },
+   {
+    "tag": "v2026.11.24",
+    "date": "2026-11-24",
+    "text": "New: only the controller you last used plays, so a Wii Remote left lying around no longer steers while you play with another controller. The menu also moves with the stick. GameCube Z opens the pause menu."
+   },
+   {
+    "tag": "v2026.11.23",
+    "date": "2026-11-23",
+    "text": "New: Stretch now keeps Aspect's height and stretches the picture wide on a widescreen TV, instead of filling the whole screen."
+   }
+  ],
+  "rakugaki": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: a crash on the missing-disc screen.\n\nFixed: discs are read more reliably while music streams."
+   },
+   {
+    "tag": "v2026.12.18",
+    "date": "2026-12-18",
+    "text": "Fixed: voices and sound effects play. They were silent before. Fixed: the music no longer wobbles during matches. Faster: busy matches run at full speed."
+   },
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "Fixed: the 240p video mode shows a picture."
+   },
+   {
+    "tag": "v2026.12.03.2",
+    "date": "2026-12-04",
+    "text": "Fixed: the game no longer stops on the final stage."
+   },
+   {
+    "tag": "v2026.12.03",
+    "date": "2026-12-03",
+    "text": "First release."
+   }
+  ],
+  "raverace": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "New in Debug: turn on Home Takes Screenshot, and a quick press of HOME saves a screenshot to sd:/wiirevs/raverace/ while the race carries on, with its number shown top right for a moment. Hold HOME for half a second to open the menu.\n\nDebug > Screenshots lists the screenshots on the SD card, newest first: choose one to see it full screen, Left/Right for the next one, any other button to go back. Once opened with A+B+HOME, Debug stays in the menu until you close the game."
+   },
+   {
+    "tag": "v2026.12.13",
+    "date": "2026-12-13",
+    "text": "Fixed: Mountain no longer slows down for a few seconds late in a race."
+   },
+   {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "text": "New: Video > Picture Width has a Stretch setting, for a 16:9 Wii on a TV set to 4:3.\n\nFixed: quitting to the Homebrew Channel no longer risks leaving its Wi-Fi off."
+   },
+   {
+    "tag": "v2026.12.08",
+    "date": "2026-12-08",
+    "text": "Fixed: Mountain no longer slows down when it's raced after another course."
+   },
+   {
+    "tag": "v2026.12.06.3",
+    "date": "2026-12-06",
+    "text": "New: Video > Picture Width has a 1:1 setting: the picture unscaled, the sharpest and slightly narrower, as suggested by a CRT player."
+   }
+  ],
+  "ridgerac": [
+   {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "text": "New: Video > Picture Width has a Stretch setting, for a 16:9 Wii on a TV set to 4:3.\n\nFixed: the rev needle now shows over the tachometer's red section. In the original arcade game it goes behind the red: a bug (or feature!) of the original, fixed here.\n\nFixed: no more slowdowns or sound breaking up when a race needs more textures than usual.\n\nFixed: quitting to the Homebrew Channel no longer risks leaving its Wi-Fi off."
+   },
+   {
+    "tag": "v2026.12.06.3",
+    "date": "2026-12-06",
+    "text": "New: Video > Picture Width has a 1:1 setting: the picture unscaled, the sharpest and slightly narrower, as suggested by a CRT player."
+   },
+   {
+    "tag": "v2026.12.06.2",
+    "date": "2026-12-06",
+    "text": "New: on a PAL Wii set to 50 Hz, the game asks at each launch whether to switch to 60 Hz (recommended: the game runs at 60). A switches, B or no answer for 15 seconds stays at 50 Hz. Fixed: on a Wii set to 50 Hz, the picture could be short with a band at the bottom. Changed: smoother when the game falls behind: it skips drawing a frame only when the Wii's graphics can't keep up."
+   },
+   {
+    "tag": "v2026.12.06",
+    "date": "2026-12-06",
+    "text": "Changed: the game only writes its log files (boot.log and stderr.log) to the SD card when Write Log is on, in the menu's Debug page (A+B+HOME). It's off by default."
+   },
+   {
+    "tag": "v2026.12.05",
+    "date": "2026-12-05",
+    "text": "New: Picture Width in the menu's Video page. Full fills the TV's picture, for flat screens; CRT is a little narrower, so the sides stay visible on a CRT. Auto, the default, uses Full at 480p and CRT otherwise."
+   }
+  ],
+  "ridgera2": [
+   {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "text": "New: Video > Picture Width has a Stretch setting, for a 16:9 Wii on a TV set to 4:3.\n\nFixed: in widescreen the rev needle no longer goes behind the tachometer's red section.\n\nFixed: no more slowdowns or sound breaking up when a race needs more textures than usual.\n\nFixed: quitting to the Homebrew Channel no longer risks leaving its Wi-Fi off.\n\nFixed: the Homebrew Channel's description of the GameCube controls no longer lists a clutch."
+   },
+   {
+    "tag": "v2026.12.06.3",
+    "date": "2026-12-06",
+    "text": "New: Video > Picture Width has a 1:1 setting: the picture unscaled, the sharpest and slightly narrower, as suggested by a CRT player."
+   },
+   {
+    "tag": "v2026.12.06.2",
+    "date": "2026-12-06",
+    "text": "New: on a PAL Wii set to 50 Hz, the game asks at each launch whether to switch to 60 Hz (recommended: the game runs at 60). A switches, B or no answer for 15 seconds stays at 50 Hz. Fixed: on a Wii set to 50 Hz, the picture could be short with a band at the bottom. Changed: smoother when the game falls behind: it skips drawing a frame only when the Wii's graphics can't keep up."
+   },
+   {
+    "tag": "v2026.12.06",
+    "date": "2026-12-06",
+    "text": "Changed: the game only writes its log files (boot.log and stderr.log) to the SD card when Write Log is on, in the menu's Debug page (A+B+HOME). It's off by default."
+   },
+   {
+    "tag": "v2026.12.05",
+    "date": "2026-12-05",
+    "text": "Fixed: far fewer dropped frames in the busy parts of a race. Fixed: pointing the Wii Remote at the menu works. It was missing from the last release. New: Picture Width in the menu's Video page. Full fills the TV's picture, for flat screens; CRT is a little narrower, so the sides stay visible on a CRT. Auto, the default, uses Full at 480p and CRT otherwise."
+   }
+  ],
+  "rollext": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz.\n\nScanlines are now drawn only in 480p: at 480i and in 50 Hz modes they flickered or disappeared."
+   },
+   {
+    "tag": "v2026.11.28.3",
+    "date": "2026-11-28",
+    "text": "New: louder by default (the game's own volume setting was left at the factory level), and no more slowdown after resetting from the menu."
+   },
+   {
+    "tag": "v2026.11.28.2",
+    "date": "2026-11-28",
+    "text": "New: Flight Stick has its own Steering Lock, 25 degrees by default, because the wrist doesn't lean as far."
+   }
+  ],
+  "scud": [
+   {
+    "tag": "v2026.12.13",
+    "date": "2026-12-13",
+    "text": "Fixed: the crash early in the second lap of the Expert course (seen with the McLaren F1, automatic and manual). The Wii ran out of room for the course's textures."
+   },
+   {
+    "tag": "v2026.12.11.1",
+    "date": "2026-12-11",
+    "text": "Faster:\n- Races run even closer to full speed. In our test race on a real Wii the game now draws 56.7 of the arcade's 57.5 frames a second on average, up from 54.9 in v2026.12.09, and dynamic frameskip measures at 1.0% of frames on average (2.9% in v2026.12.09). The game itself is unchanged: only the Wii's work drawing it got quicker.\n\nFixed:\n- Settings saved by earlier releases load again. Since v2026.12.09 a settings file from an older release was ignored whole, so Free Play, the picture and your buttons were lost and the game asked for coins.\n- The crash early in the first lap of the Expert course (seen with the McLaren F1 and automatic transmission).\n- Picture Stretch is back, for a 16:9 Wii on a widescreen TV.\n- 240p shows a picture again."
+   },
+   {
+    "tag": "v2026.12.11",
+    "date": "2026-12-11",
+    "text": "Faster:\n- Races run even closer to full speed. In our test race on a real Wii the game now draws 56.7 of the arcade's 57.5 frames a second on average, up from 54.9 in the last release, and dynamic frameskip measures at 1.0% of frames on average (2.9% in the last release). The game itself is unchanged: only the Wii's work drawing it got quicker.\n\nFixed:\n- The crash early in the first lap of the Expert course (seen with the McLaren F1 and automatic transmission).\n- Picture Stretch is back, for a 16:9 Wii on a widescreen TV.\n- 240p shows a picture again."
+   },
+   {
+    "tag": "v2026.12.09",
+    "date": "2026-12-09",
+    "text": "Faster:\n- Races run much closer to full speed. In our test race on a real Wii the game now draws 54.9 of the arcade's 57.5 frames a second on average, up from 49.3 in the last release, and dynamic frameskip measures at 2.9% of frames on average (8.9% in the last release). The game itself is unchanged: only the Wii's work drawing it got quicker."
+   },
+   {
+    "tag": "v2026.12.07.2",
+    "date": "2026-12-07",
+    "text": "Fixed: quitting when started from a forwarder channel no longer leaves a black screen that needs the Wii switching off. Without the Homebrew Channel's return stub (the \"STUBHAXX\" at 0x80001804, which a forwarder doesn't leave), Scud's quit waited forever on a black screen: it called wgx_exit(NULL, 1), where 1 means \"hold\" (meant only for test builds). It now calls wgx_exit(NULL, 0), so without the stub it goes to the Wii Menu, as the other WiiRevs ports do. Started from the Homebrew Channel, it returns there as before. Scud is the only WiiRevs port that had this bug: the others already go to the Wii Menu."
+   }
+  ],
+  "evahana": [
+   {
+    "tag": "v2026.12.19.2",
+    "date": "2026-12-19",
+    "text": "Help shows the game's own pictures again, read from your copy of the game: copy EVA_HANA.HLP from the CD's EVA_HANA folder into sd:/wiirevs/evahana/ along with the other files. Without it the game still runs, and Help shows its text only.\n\nFixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
+   },
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz.\n\nThe Help pictures taken from the game's own help file are no longer included; the Help text is all still there. A later version will show them again, read from your copy of the game."
+   }
+  ],
+  "slicks": [
+   {
+    "tag": "v2026.12.10",
+    "date": "2026-12-10",
+    "text": "New: a 240p option (Video in the menu), and Picture Width (Auto by default). The GameCube controller opens the menu with Z."
+   },
+   {
+    "tag": "v2026.12.05",
+    "date": "2026-12-05",
+    "text": "First release."
+   }
+  ],
+  "speedup": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz.\n\nScanlines are now drawn only in 480p: at 480i and in 50 Hz modes they flickered or disappeared."
+   },
+   {
+    "tag": "v2026.11.26",
+    "date": "2026-11-26",
+    "text": "First release."
+   }
+  ],
+  "surfplnt": [
+   {
+    "tag": "v2026.12.13",
+    "date": "2026-12-13",
+    "text": "First release."
+   }
+  ],
+  "thrilld": [
+   {
+    "tag": "v2026.12.13",
+    "date": "2026-12-13",
+    "text": "Fixed: the crash in attract mode. Left running, the game crashed on the BEST 30 DRIVERS ranking screen, about a minute and a half after starting."
+   },
+   {
+    "tag": "v2026.12.12",
+    "date": "2026-12-12",
+    "text": "First release."
+   }
+  ],
+  "virtuaracing": [
+   {
+    "tag": "v2026.12.19",
+    "date": "2026-12-19",
+    "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
+   },
+   {
+    "tag": "v2026.12.05",
+    "date": "2026-12-05",
+    "text": "Fixed: switching Free Play off in the menu no longer stutters, and the setting is now saved. New: point the Wii Remote at the menu to use it. Press A on a row to choose it, or hold A and slide across a value to change it. New: Picture Width in the menu's Video page. Full fills the TV's picture, for flat screens; CRT is a little narrower, so the sides stay visible on a CRT. Auto, the default, uses Full at 480p and CRT otherwise."
+   },
+   {
+    "tag": "v2026.12.02",
+    "date": "2026-12-02",
+    "text": "Fixed: the GameCube controller now rumbles."
+   },
+   {
+    "tag": "v2026.11.26.2",
+    "date": "2026-11-26",
+    "text": "New: the pause menu's Credits end with the build's date and version, so you can tell which you have."
+   },
+   {
+    "tag": "v2026.11.26",
+    "date": "2026-11-26",
+    "text": "New: only the controller you're playing with rumbles and steers, so a Wii Remote left lying about no longer steers by its tilt."
+   }
+  ],
+  "wipeout3se": [
+   {
+    "tag": "v2026.12.18.2",
+    "date": "2026-12-18",
+    "text": "Fixed: the Xpander music track plays, in Audio Setup and in races (it was silent)."
+   },
+   {
+    "tag": "v2026.12.18",
+    "date": "2026-12-18",
+    "text": "Fixed: the 240p video mode shows a picture (it was black, and on a Wii it could crash). The pause menu has a new Video Mode row: Auto, 480i, 480p, 240p or 576i.\n\nFixed: a large pale-cyan triangle no longer appears across the bottom left of the screen in races, and there are fewer one-pixel cracks and lines along texture edges.\n\nFaster: fewer frames skipped in races on a Wii.\n\nChanged: in the Wii Remote's second layout, 1 is thrust and 2 changes the view, as in the other WiiRevs games."
+   },
+   {
+    "tag": "v2026.12.08.3",
+    "date": "2026-12-08",
+    "text": "Fixed: races no longer drop to 30 fps on screen after a slowdown, in split screen most of all. Fixed: two-player split-screen races now draw (the screen stayed black at the start). Fixed: in widescreen, the right-hand view of split screen now reaches the edge of the screen."
+   }
+  ]
+ }
+}
