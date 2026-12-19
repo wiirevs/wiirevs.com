@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T16:24:47.220Z",
+  "generated": "2026-12-19T16:33:27.974Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.19.3",
@@ -662,10 +662,10 @@
       "platform": "Arcade",
       "bonus": false,
       "release_date": "2026-11-25",
-      "latest_release": "v2026.12.19",
+      "latest_release": "v2026.12.19.2",
       "repo": "wiirevs/virtuaracing",
       "download_url": "https://github.com/wiirevs/virtuaracing/releases",
-      "sha256": "f52fd926d1a226ceb801df4c157821ea77fe5e9b1efa7c1805046ef61e762d1d",
+      "sha256": "b69d88f16d04bff6ed54b2c8ffb60f85f0118da7fe4146757f7033d53202dc34",
       "title_image": "images/virtuaracing-title.png",
       "gameplay_image": "images/virtuaracing-attract4.png",
       "players": "1",

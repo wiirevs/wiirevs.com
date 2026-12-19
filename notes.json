@@ -483,6 +483,11 @@
   ],
   "virtuaracing": [
    {
+    "tag": "v2026.12.19.2",
+    "date": "2026-12-19",
+    "text": "Fixed: the version shown in the Homebrew Channel is now the release date, so Pit Lane no longer offers this update over and over to a copy installed by hand. The game itself is unchanged."
+   },
+   {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
     "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
@@ -501,11 +506,6 @@
     "tag": "v2026.11.26.2",
     "date": "2026-11-26",
     "text": "New: the pause menu's Credits end with the build's date and version, so you can tell which you have."
-   },
-   {
-    "tag": "v2026.11.26",
-    "date": "2026-11-26",
-    "text": "New: only the controller you're playing with rumbles and steers, so a Wii Remote left lying about no longer steers by its tilt."
    }
   ],
   "wipeout3se": [
