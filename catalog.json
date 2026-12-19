@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated": "2026-12-19T15:35:26.232Z",
+  "generated": "2026-12-19T15:37:47.154Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
-    "latest_release": "v2026.12.19",
+    "latest_release": "v2026.12.19.2",
     "repo": "wiirevs/pitlane",
-    "sha256": "b40b25726484b6fd3304d254f99dad85b93c894d0048d96fbb6f8b4db5d44660"
+    "sha256": "5f5e7e2e987cb254e89c3c95dfb33dea8f3fd7b4e9afca3d411cf0ee441c4dec"
   },
   "news": [
     {
