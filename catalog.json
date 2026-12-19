@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T12:40:18.784Z",
+  "generated": "2026-12-19T12:52:13.679Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.14",
@@ -528,10 +528,10 @@
       "platform": "Windows",
       "bonus": true,
       "release_date": "2026-11-27",
-      "latest_release": "v2026.12.19",
+      "latest_release": "v2026.12.19.2",
       "repo": "wiirevs/evahana",
       "download_url": "https://github.com/wiirevs/evahana/releases",
-      "sha256": "ef6dc36d7ce6b1d54a9dcdafdeb02f1080456a59601107cb7d334b1748af8fb6",
+      "sha256": "c95028b4ab5e754912c843c6d78deb129b7b8536fc75b6c6d15de825edb0f031",
       "title_image": "images/evahana-title.png",
       "gameplay_image": "images/evahana-gameplay.png",
       "players": "1",
