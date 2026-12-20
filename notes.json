@@ -249,6 +249,11 @@
   ],
   "radikalb": [
    {
+    "tag": "v2026.12.20",
+    "date": "2026-12-20",
+    "text": "Sound is now in stereo, as the cabinet's left and right speakers (the woofer plays on both). Fixes #1."
+   },
+   {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
     "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz.\n\nScanlines are now drawn only in 480p: at 480i and in 50 Hz modes they flickered or disappeared."
@@ -267,11 +272,6 @@
     "tag": "v2026.11.24",
     "date": "2026-11-24",
     "text": "New: only the controller you last used plays, so a Wii Remote left lying around no longer steers while you play with another controller. The menu also moves with the stick. GameCube Z opens the pause menu."
-   },
-   {
-    "tag": "v2026.11.23",
-    "date": "2026-11-23",
-    "text": "New: Stretch now keeps Aspect's height and stretches the picture wide on a widescreen TV, instead of filling the whole screen."
    }
   ],
   "rakugaki": [

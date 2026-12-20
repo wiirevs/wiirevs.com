@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-19T18:03:29.495Z",
+  "generated": "2026-12-20T16:38:18.679Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.19.3",
@@ -351,10 +351,10 @@
       "platform": "Arcade",
       "bonus": false,
       "release_date": "2026-11-22",
-      "latest_release": "v2026.12.19",
+      "latest_release": "v2026.12.20",
       "repo": "wiirevs/radikalb",
       "download_url": "https://github.com/wiirevs/radikalb/releases",
-      "sha256": "408fc0e18d956fbfce607683ff68dfd400ff0505d08015f5efe6f70635ea27e9",
+      "sha256": "09c6df778c6a05b6072219c89df41a23c9e25c51f303deb4c932013e06ea09af",
       "title_image": "images/radikalb-title.png",
       "gameplay_image": "images/radikalb-attract3.png",
       "players": "1",
