@@ -510,6 +510,11 @@
   ],
   "wipeout3se": [
    {
+    "tag": "v2026.12.21",
+    "date": "2026-12-21",
+    "text": "Fixed: race replays follow the race (they went off course at the first airbrake). Changed: small stick movements steer, and full lock is at the end of the stick. Known: after a long race with a lot of steering (about 2 minutes), the replay is full and View Replay isn't offered."
+   },
+   {
     "tag": "v2026.12.18.2",
     "date": "2026-12-18",
     "text": "Fixed: the Xpander music track plays, in Audio Setup and in races (it was silent)."
