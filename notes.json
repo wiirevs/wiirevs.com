@@ -464,6 +464,11 @@
   ],
   "surfplnt": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Fixed: the Classic Controller and GameCube sticks now turn the board properly, with full turn from 80% of the stick's travel. Fixed: music could crackle in busy scenes. Changed: the game always runs at 60 Hz. A PAL Wii set to 50 Hz is asked to play at 60 Hz or quit. Changed: on a GameCube controller, Z opens the menu and X is coin. New: Picture Width in the Video menu, including 1:1 for CRTs."
+   },
+   {
     "tag": "v2026.12.13",
     "date": "2026-12-13",
     "text": "First release."
