@@ -64,6 +64,11 @@
   ],
   "flicky": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
+   {
     "tag": "v2026.12.10",
     "date": "2026-12-10",
     "text": "New: Picture Width in the menu (Auto by default), and Video names the console's own mode beside 240p. On the GameCube controller Z opens the menu and R adds a coin."
@@ -115,6 +120,11 @@
   ],
   "gticlub": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; shift down is D-pad down."
+   },
+   {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
     "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
@@ -133,11 +143,6 @@
     "tag": "v2026.11.24",
     "date": "2026-11-24",
     "text": "New: only the controller you last used plays, so a Wii Remote left lying around no longer steers while you play with another controller. The menu also moves with the stick."
-   },
-   {
-    "tag": "v2026.11.23",
-    "date": "2026-11-23",
-    "text": "New: Stretch now keeps Aspect's height and stretches the picture wide on a widescreen TV, instead of filling the whole screen."
    }
   ],
   "augusta": [
@@ -176,6 +181,11 @@
   ],
   "orunners": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
+   {
     "tag": "v2026.12.11",
     "date": "2026-12-11",
     "text": "New: on the sideways Wii Remote 1 accelerates and 2 brakes, D-pad up is the DJ button and D-pad down plays the next song. Controls saved by an earlier version take these new buttons once. The missing-files screen shows the folder with one slash."
@@ -198,6 +208,11 @@
   ],
   "rrtype4": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: the 50 Hz video mode has been removed. The game always runs at 60 Hz."
+   },
+   {
     "tag": "v2026.12.19.2",
     "date": "2026-12-19",
     "text": "New in Debug: turn on Home Takes Screenshot, and a quick press of HOME saves a screenshot to sd:/wiirevs/rrtype4/ while the game carries on, with its number shown top right for a moment. Hold HOME for half a second to open the menu.\n\nDebug > Screenshots lists the screenshots on the SD card, newest first: choose one to see it full screen, Left/Right for the next one, any other button to go back. Once opened with A+B+HOME, Debug stays in the menu until you close the game."
@@ -216,14 +231,14 @@
     "tag": "v2026.12.18",
     "date": "2026-12-18",
     "text": "Fixed: the 240p video mode no longer crashes, at boot or in play, and shows the full picture.\n\nFaster: the game starts about 3 seconds sooner, and the HD HUD textures are smaller."
-   },
-   {
-    "tag": "v2026.12.15",
-    "date": "2026-12-15",
-    "text": "Fixed: saving and loading on the memory card work (saving always failed before).\n\nFixed: A confirms in the Grand Prix pause menu.\n\nFixed: a Wii U Pro Controller's analog stick no longer steers by itself when left alone.\n\nChanged: the Debug page's rows are named Save Screenshot and Save Perf Snapshot."
    }
   ],
   "racingj": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; shift down is D-pad down."
+   },
    {
     "tag": "v2026.12.13",
     "date": "2026-12-13",
@@ -246,6 +261,11 @@
    }
   ],
   "racingj2": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; shift down is D-pad down."
+   },
    {
     "tag": "v2026.12.13",
     "date": "2026-12-13",
@@ -291,6 +311,11 @@
   ],
   "rakugaki": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: the 50 Hz video mode has been removed. The game always runs at 60 Hz."
+   },
+   {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
     "text": "Fixed: a crash on the missing-disc screen.\n\nFixed: discs are read more reliably while music streams."
@@ -309,14 +334,14 @@
     "tag": "v2026.12.03.2",
     "date": "2026-12-04",
     "text": "Fixed: the game no longer stops on the final stage."
-   },
-   {
-    "tag": "v2026.12.03",
-    "date": "2026-12-03",
-    "text": "First release."
    }
   ],
   "raverace": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; the clutch is now D-pad down."
+   },
    {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
@@ -336,14 +361,14 @@
     "tag": "v2026.12.08",
     "date": "2026-12-08",
     "text": "Fixed: Mountain no longer slows down when it's raced after another course."
-   },
-   {
-    "tag": "v2026.12.06.3",
-    "date": "2026-12-06",
-    "text": "New: Video > Picture Width has a 1:1 setting: the picture unscaled, the sharpest and slightly narrower, as suggested by a CRT player."
    }
   ],
   "ridgerac": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; the clutch is now D-pad down."
+   },
    {
     "tag": "v2026.12.11",
     "date": "2026-12-11",
@@ -363,14 +388,14 @@
     "tag": "v2026.12.06",
     "date": "2026-12-06",
     "text": "Changed: the game only writes its log files (boot.log and stderr.log) to the SD card when Write Log is on, in the menu's Debug page (A+B+HOME). It's off by default."
-   },
-   {
-    "tag": "v2026.12.05",
-    "date": "2026-12-05",
-    "text": "New: Picture Width in the menu's Video page. Full fills the TV's picture, for flat screens; CRT is a little narrower, so the sides stay visible on a CRT. Auto, the default, uses Full at 480p and CRT otherwise."
    }
   ],
   "ridgera2": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu."
+   },
    {
     "tag": "v2026.12.11",
     "date": "2026-12-11",
@@ -390,14 +415,14 @@
     "tag": "v2026.12.06",
     "date": "2026-12-06",
     "text": "Changed: the game only writes its log files (boot.log and stderr.log) to the SD card when Write Log is on, in the menu's Debug page (A+B+HOME). It's off by default."
-   },
-   {
-    "tag": "v2026.12.05",
-    "date": "2026-12-05",
-    "text": "Fixed: far fewer dropped frames in the busy parts of a race. Fixed: pointing the Wii Remote at the menu works. It was missing from the last release. New: Picture Width in the menu's Video page. Full fills the TV's picture, for flat screens; CRT is a little narrower, so the sides stay visible on a CRT. Auto, the default, uses Full at 480p and CRT otherwise."
    }
   ],
   "rollext": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; the coin is now X."
+   },
    {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
@@ -415,6 +440,11 @@
    }
   ],
   "scud": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu."
+   },
    {
     "tag": "v2026.12.13",
     "date": "2026-12-13",
@@ -434,11 +464,6 @@
     "tag": "v2026.12.09",
     "date": "2026-12-09",
     "text": "Faster:\n- Races run much closer to full speed. In our test race on a real Wii the game now draws 54.9 of the arcade's 57.5 frames a second on average, up from 49.3 in the last release, and dynamic frameskip measures at 2.9% of frames on average (8.9% in the last release). The game itself is unchanged: only the Wii's work drawing it got quicker."
-   },
-   {
-    "tag": "v2026.12.07.2",
-    "date": "2026-12-07",
-    "text": "Fixed: quitting when started from a forwarder channel no longer leaves a black screen that needs the Wii switching off. Without the Homebrew Channel's return stub (the \"STUBHAXX\" at 0x80001804, which a forwarder doesn't leave), Scud's quit waited forever on a black screen: it called wgx_exit(NULL, 1), where 1 means \"hold\" (meant only for test builds). It now calls wgx_exit(NULL, 0), so without the stub it goes to the Wii Menu, as the other WiiRevs ports do. Started from the Homebrew Channel, it returns there as before. Scud is the only WiiRevs port that had this bug: the others already go to the Wii Menu."
    }
   ],
   "evahana": [
@@ -467,6 +492,11 @@
   ],
   "speedup": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu; the coin is now D-pad down."
+   },
+   {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
     "text": "Fixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz.\n\nScanlines are now drawn only in 480p: at 480i and in 50 Hz modes they flickered or disappeared."
@@ -491,6 +521,11 @@
   ],
   "thrilld": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer. Changed: on a GameCube controller, Z opens the menu."
+   },
+   {
     "tag": "v2026.12.13",
     "date": "2026-12-13",
     "text": "Fixed: the crash in attract mode. Left running, the game crashed on the BEST 30 DRIVERS ranking screen, about a minute and a half after starting."
@@ -502,6 +537,11 @@
    }
   ],
   "virtuaracing": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
    {
     "tag": "v2026.12.19.2",
     "date": "2026-12-19",
@@ -521,11 +561,6 @@
     "tag": "v2026.12.02",
     "date": "2026-12-02",
     "text": "Fixed: the GameCube controller now rumbles."
-   },
-   {
-    "tag": "v2026.11.26.2",
-    "date": "2026-11-26",
-    "text": "New: the pause menu's Credits end with the build's date and version, so you can tell which you have."
    }
   ],
   "wipeout3se": [
