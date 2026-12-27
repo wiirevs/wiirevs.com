@@ -37,6 +37,11 @@
   ],
   "bublbobl": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
+   {
     "tag": "v2026.12.10",
     "date": "2026-12-10",
     "text": "New: Picture Width in the menu (Auto by default), and Video names the console's own mode beside 240p. On the GameCube controller Z opens the menu and R adds a coin."
@@ -55,11 +60,6 @@
     "tag": "v2026.11.23",
     "date": "2026-11-23",
     "text": "New: Stretch now keeps Aspect's height and stretches the picture wide on a widescreen TV, instead of filling the whole screen."
-   },
-   {
-    "tag": "v2026.11.22",
-    "date": "2026-11-22",
-    "text": "New: a Stretch picture mode, which fills the whole screen, and clearer help for each Picture mode in the pause menu."
    }
   ],
   "flicky": [
@@ -85,6 +85,11 @@
    }
   ],
   "galpanix": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
    {
     "tag": "v2026.12.19",
     "date": "2026-12-19",
@@ -146,6 +151,11 @@
    }
   ],
   "augusta": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
    {
     "tag": "v2026.12.11",
     "date": "2026-12-11",
@@ -468,6 +478,11 @@
   ],
   "evahana": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
+   {
     "tag": "v2026.12.19.2",
     "date": "2026-12-19",
     "text": "Help shows the game's own pictures again, read from your copy of the game: copy EVA_HANA.HLP from the CD's EVA_HANA folder into sd:/wiirevs/evahana/ along with the other files. Without it the game still runs, and Help shows its text only.\n\nFixed: on a PAL Wii set to 50 Hz, the game now asks when it starts whether to switch to 60 Hz."
@@ -479,6 +494,11 @@
    }
   ],
   "slicks": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Fixed: a crash that could stop the game during the demo race, or when a button was pressed during it. Changed: this game now needs 60 Hz. On a PAL Wii set to 50 Hz it asks to switch to 60 Hz, and quits if you say no or don't answer."
+   },
    {
     "tag": "v2026.12.10",
     "date": "2026-12-10",
@@ -564,6 +584,11 @@
    }
   ],
   "wipeout3se": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: the 50 Hz video mode has been removed. The game always runs at 60 Hz."
+   },
    {
     "tag": "v2026.12.21",
     "date": "2026-12-21",
