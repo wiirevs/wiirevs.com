@@ -113,6 +113,11 @@
   ],
   "gticlub2": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Changed: the game always runs at 60 Hz; a PAL Wii set to 50 Hz is asked to play at 60 Hz or quit. Changed: on a GameCube controller, Z alone opens the menu and D-pad up is coin."
+   },
+   {
     "tag": "v2026.12.02",
     "date": "2026-12-02",
     "text": "Fixed: the GameCube controller works (it wasn't seen at all). New: Classic Controller support, only the controller you last used plays and rumbles, and Controls > Buttons in the menu changes what each button does."

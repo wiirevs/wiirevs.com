@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T17:05:00.717Z",
+  "generated": "2026-12-27T18:45:20.762Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.20",
@@ -147,10 +147,10 @@
       "platform": "Arcade",
       "bonus": false,
       "release_date": "2026-12-01",
-      "latest_release": "v2026.12.02",
+      "latest_release": "v2026.12.27",
       "repo": "wiirevs/gticlub2",
       "download_url": "https://github.com/wiirevs/gticlub2/releases",
-      "sha256": "1919f12316a68f5e08ca65b21a3433cc880646e107eb4a209524f9f0c5f07e3a",
+      "sha256": "9a3e5b1cbd67cef5fb3d83346fb56d4db13acc9c39352a1a2e32ddd673110897",
       "title_image": "images/gticlub2-title.png",
       "gameplay_image": "images/gticlub2-attract4.png",
       "players": "1",
