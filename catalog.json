@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T14:03:34.960Z",
+  "generated": "2026-12-27T14:33:56.065Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.20",
@@ -53,10 +53,10 @@
       "platform": "Arcade",
       "bonus": true,
       "release_date": "2026-12-09",
-      "latest_release": "v2026.12.27",
+      "latest_release": "v2026.12.27.2",
       "repo": "wiirevs/boogwing",
       "download_url": "https://github.com/wiirevs/boogwing/releases",
-      "sha256": "1c3f093d6995e7ea0344dce0f74caa78091d946ab929a6b1eba3269055a3571e",
+      "sha256": "d46063dcf6ea3a8cd26e3cacce9708a16e3c78dd2cccca46e7e799dcaed3e057",
       "title_image": "images/boogwing-title.png",
       "gameplay_image": "images/boogwing-gameplay.png",
       "players": "2 co-op",

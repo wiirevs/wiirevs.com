@@ -15,6 +15,11 @@
   ],
   "boogwing": [
    {
+    "tag": "v2026.12.27.2",
+    "date": "2026-12-27",
+    "text": "Fixed: short gaps in the sound when the scene changes."
+   },
+   {
     "tag": "v2026.12.27",
     "date": "2026-12-27",
     "text": "Fixed: on a PAL Wii set to 50 Hz the game ran slow. It now always runs at 60 Hz, and asks to play at 60 Hz or quit. Changed: on a GameCube controller, Z opens the menu and R is coin."
