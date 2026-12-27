@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T18:45:20.762Z",
+  "generated": "2026-12-27T19:23:04.242Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.20",
@@ -8,6 +8,11 @@
     "sha256": "717bdb7b91c1853fc1adb16fecaeecf155440015184bb7e3890185ce58026985"
   },
   "news": [
+    {
+      "date": "2026-12-27",
+      "title": "All games now need 60 Hz",
+      "body": "From today's updates, every WiiRevs game needs 60 Hz. That means 480p (with component cables or an HDMI adapter), NTSC, or PAL 60.\n\nIf your PAL Wii is set to 50 Hz, most games will ask before they start: press A to play at 60 Hz, or B to quit. To change it for good, go to Wii Settings > Screen > TV Resolution and choose 60 Hz (480i), or EDTV/HDTV (480p).\n\nWhy the change? The original games were made for 60 Hz. On a 50 Hz screen they have to run slow or skip frames, and the sound can break up. We'd rather they played as they should.\n\nIf your TV only works at 50 Hz, we're sorry: the new versions won't work on it."
+    },
     {
       "date": "2026-12-19",
       "title": "ROM audit and release notes",
