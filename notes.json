@@ -3,12 +3,22 @@
  "games": {
   "aligator": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Fixed: on a PAL Wii set to 50 Hz the game ran slow. It now always runs at 60 Hz, and asks to play at 60 Hz or quit."
+   },
+   {
     "tag": "v2026.12.15",
     "date": "2026-12-15",
     "text": "First release."
    }
   ],
   "boogwing": [
+   {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Fixed: on a PAL Wii set to 50 Hz the game ran slow. It now always runs at 60 Hz, and asks to play at 60 Hz or quit. Changed: on a GameCube controller, Z opens the menu and R is coin."
+   },
    {
     "tag": "v2026.12.10",
     "date": "2026-12-10",
@@ -249,6 +259,11 @@
   ],
   "radikalb": [
    {
+    "tag": "v2026.12.27",
+    "date": "2026-12-27",
+    "text": "Fixed: the Classic Controller and GameCube sticks now steer as far as they are pushed. Fixed: coin works on the GameCube controller again (R). Changed: the game always runs at 60 Hz; a PAL Wii set to 50 Hz is asked to play at 60 Hz or quit."
+   },
+   {
     "tag": "v2026.12.20",
     "date": "2026-12-20",
     "text": "Sound is now in stereo, as the cabinet's left and right speakers (the woofer plays on both). Fixes #1."
@@ -267,11 +282,6 @@
     "tag": "v2026.11.25",
     "date": "2026-11-25",
     "text": "New: the game's files can be on a USB drive, in usb1:/wiirevs/radikalb/. The SD card's are used when both have them."
-   },
-   {
-    "tag": "v2026.11.24",
-    "date": "2026-11-24",
-    "text": "New: only the controller you last used plays, so a Wii Remote left lying around no longer steers while you play with another controller. The menu also moves with the stick. GameCube Z opens the pause menu."
    }
   ],
   "rakugaki": [
