@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-27T19:40:08.922Z",
+  "generated": "2026-12-28T00:36:33.390Z",
   "base_url": "https://wiirevs.com/",
   "launcher": {
     "latest_release": "v2026.12.27",
@@ -615,10 +615,10 @@
       "platform": "Arcade",
       "bonus": false,
       "release_date": "2026-12-13",
-      "latest_release": "v2026.12.27",
+      "latest_release": "v2026.12.28",
       "repo": "wiirevs/surfplnt",
       "download_url": "https://github.com/wiirevs/surfplnt/releases",
-      "sha256": "e2391c2546ac57c9d48e55d80be47395ba73c0469364d318c633505705dd6550",
+      "sha256": "43c48c1c702309f21804bac3d917780b3e5c0a51e4eaf46e0b82f1bcbf42190d",
       "title_image": "images/surfplnt-title.png",
       "gameplay_image": "images/surfplnt-attract.png",
       "players": "1",
